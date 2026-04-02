@@ -9,3 +9,5 @@ my to do list for this assignment:
 3. the word count must not exceed 3000 words but must be over 1000
 
 4. at the end of the development of the game in the wiki i must make sure to write a post mortem which will reflect on my work and what i did well and what i can avoid for next time as well as what solutions i came up with to avoid these problems in the future.
+
+5. the game that i will create 3D hunter game which will include a point system as well as moving to 3 different areas and a gun to shoot the animals that appear in the game.
