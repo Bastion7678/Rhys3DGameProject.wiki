@@ -8,5 +8,7 @@ duck hunt is a arcade shooter published by nintendo in 1984 for the NES (Nintend
 
 the gameplay in duck hunt is an old retro arcade that is first person and has a score system that goes up as you shoot ducks, the meter at the bottom displays the amount of ducks in the levels that are currently in the level showing the player. The score the player builds as they shoot the ducks and you must score a certain amount in order to progress the level.
 
+the ideas i am intending on using from duck hunt is the ui system with the score and the ammo for information and progress  
+
 
 
