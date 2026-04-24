@@ -17,3 +17,5 @@ the next game is Duck Season made by Stress Level Zero (sep 14 2017)
 the main gameplay for the duck season is the transition of the different sections and how the player has to look in different directions and reload the weapon manually this improves the core gameplay of the original game made by nintendo as since it is a vr game the player can aim and use their own eyes to shoot the ducks you can also shoot disks when they fly up for bonus points but shooting the dog when he shows up will deduct points. 
 
 this game follows the game rules as the old game made by nintendo which is there will be a set of ducks and there will be a target to hit them all and the ducks will fly by twice and if you miss them it will affect your score and i will be taking inspiration from both gameplays and intergrate the gameplay with my own unique animals and weapons and different environments.  
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/b19a4a45-e277-480e-9f14-0b4abdb5108d" />
