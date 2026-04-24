@@ -13,3 +13,5 @@ the ideas i am intending on using from duck hunt is the ui system with the score
 the next game is Duck Season made by Stress Level Zero (sep 14 2017)
 
 <img width="461" height="217" alt="image" src="https://github.com/user-attachments/assets/12bc7be6-9762-40f3-ad71-6d70822260ed" />
+
+the main gameplay for the duck season is the transition of the different sections and how the player has to look in different directions and reload the weapon manually this improves the core gameplay of the original game made by nintendo as since it is a vr game the player can aim and use their own eyes to shoot the ducks you can also shoot disks when they fly up for bonus points but shooting the dog when he shows up will deduct points. 
