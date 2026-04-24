@@ -19,3 +19,10 @@ the main gameplay for the duck season is the transition of the different section
 this game follows the game rules as the old game made by nintendo which is there will be a set of ducks and there will be a target to hit them all and the ducks will fly by twice and if you miss them it will affect your score and i will be taking inspiration from both gameplays and intergrate the gameplay with my own unique animals and weapons and different environments.  
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/b19a4a45-e277-480e-9f14-0b4abdb5108d" />
+
+<img width="976" height="976" alt="image" src="https://github.com/user-attachments/assets/b0071979-e752-4b37-bf04-b7ac541adb5c" />
+
+<img width="976" height="976" alt="image" src="https://github.com/user-attachments/assets/57141a4b-d3cb-417d-9dda-680ec2d620e3" />
+
+the intro to the game presents you on how the gameplay works and it will also allow you to change the settings of what hands you prefer to shoot from as it will add to the experience that the player will have if the choice for the side you can shoot from is available. 
+
