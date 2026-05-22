@@ -38,3 +38,42 @@ public class BowVersion1 : MonoBehaviour
     }
 }
 ```
+this was my code for the bow i created which is what gave me a fire cooldown and damage and range changer.
+
+```cs
+using NUnit.Framework;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+
+public class RangedDamage : MonoBehaviour
+{
+    public float Damage;
+    public float BulletRange;
+    private Transform PlayerCamera;
+
+    private void Start()
+    {
+        PlayerCamera = Camera.main.transform;
+    }
+
+    public void Shoot()
+    {
+
+        Debug.Log("shot");
+        Ray gunRay = new Ray(PlayerCamera.position, PlayerCamera.forward);
+        if (Physics.Raycast(gunRay, out RaycastHit hitInfo, BulletRange))
+        {
+            Debug.Log("hit");
+            if (hitInfo.collider.gameObject.TryGetComponent(out Targets enemy))
+            {
+                enemy.Health -= Damage;
+                Debug.Log("Hits");
+            }
+            
+
+            
+        }
+    }
+```
