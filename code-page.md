@@ -77,3 +77,42 @@ public class RangedDamage : MonoBehaviour
         }
     }
 ```
+
+```cs
+using UnityEngine;
+
+public class Targets : MonoBehaviour
+{
+    [SerializeField] private float startingHealth;
+    private float health;
+    public float Health
+    {
+
+        get
+        {
+            return health;
+        }
+        set
+        {
+                       health = value;
+            Debug.Log(health);
+            if (health <= 0)
+            {
+                Destroy(gameObject);
+            }
+        }
+    }
+    private void Start()
+    {
+        Health = startingHealth;
+    }
+
+    void Update()
+    {
+        if (health <= 0)
+        {
+           
+            Destroy(gameObject);
+        }
+    }
+```
