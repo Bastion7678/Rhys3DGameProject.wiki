@@ -226,3 +226,15 @@ public class PlayerCam : MonoBehaviour
         orientation.rotation = Quaternion.Euler(0, yRotation, 0);
     }
 ```
+
+```cs
+public class MoveCamera : MonoBehaviour
+{
+    public Transform cameraPosition;
+
+    private void Update()
+    {
+       transform.position = cameraPosition.position;
+    }
+}
+```
