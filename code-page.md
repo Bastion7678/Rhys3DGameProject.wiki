@@ -1,6 +1,6 @@
 this is the page where i will keep all the code i used for my game:
 
-``
+```cs
 public class BowVersion1 : MonoBehaviour
 {
 
@@ -37,8 +37,4 @@ public class BowVersion1 : MonoBehaviour
         }
     }
 }
-
-
-
-
-``
+```
