@@ -238,3 +238,29 @@ public class MoveCamera : MonoBehaviour
     }
 }
 ```
+
+```cs
+public class MainMenu : MonoBehaviour
+{
+    void Start()
+    {
+        Cursor.visible = true;
+    }
+    public void StartGame()
+    {
+        SceneManager.LoadScene(1);
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
+    }
+
+    private void Update()
+    {
+        if (Input.GetKeyDown("escape"))
+        {
+            Application.Quit();
+        }
+    }
+```
