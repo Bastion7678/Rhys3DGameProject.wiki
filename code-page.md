@@ -264,3 +264,16 @@ public class MainMenu : MonoBehaviour
         }
     }
 ```
+
+```cs
+public class finishscript : MonoBehaviour
+{
+    public void OnTriggerEnter(Collider collision)
+    {       
+        if (collision.CompareTag("Player"))
+        {
+            SceneManager.LoadScene(0);
+        }
+    }
+}
+```
